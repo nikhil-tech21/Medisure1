@@ -1,0 +1,15 @@
+# Node
+node_modules/
+.cache/
+*.pack
+
+# Build
+dist/
+build/
+
+# Env
+.env
+.env.*
+
+# OS
+.DS_Store
